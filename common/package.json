@@ -358,7 +358,7 @@
     "poseidon-lite": "^0.2.0",
     "snarkjs": "^0.7.5",
     "typescript-parser": "^2.6.1",
-    "uuid": "^11.1.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@types/js-sha1": "^0.6.3",

@@ -82,7 +82,7 @@
     "qrcode.react": "^4.1.0",
     "react-spinners": "^0.14.1",
     "socket.io-client": "^4.8.1",
-    "uuid": "^11.1.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@size-limit/preset-big-lib": "^11.2.0",
